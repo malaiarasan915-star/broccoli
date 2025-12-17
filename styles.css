@@ -1,0 +1,1258 @@
+@import url('https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Bebas+Neue&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* sub header */
+.sub-header {
+   display:flex;
+}
+
+/* img */
+div a {
+    text-decoration: none;
+    color: black;
+}
+
+/* location */
+ .location {
+    width: 200px;
+    padding: 4px;
+    margin: 5px 150px;
+    font-size: 18px;
+} 
+.location i {
+    padding: 5px;
+}
+
+.location:hover a {
+    color: #9ec639;
+}
+
+/* email */
+.email {
+    width: 200px;
+    padding: 5px;
+    margin: 5px -150px;
+    font-size: 18px;
+}
+
+.email i {
+    padding: 5px;
+}
+
+.email:hover a {
+    color: #9ec639;
+}
+
+/* languages */
+ .languages {
+    width: 100px;
+    padding: 5px;
+    margin: 5px ;
+    margin-left: 720px;
+    font-size: 20px;
+}
+
+.languages:hover a {
+    color: #9ec639;
+}
+
+.languages:hover ul {
+    visibility: visible;
+}
+
+/* icon */
+i {
+    color: #9ec639;
+}
+
+.icon i {
+    color: black;
+    padding: 7px;
+    margin: 5px 0px;
+    font-size: 18px;
+}
+
+.icon :hover i {
+    color: #9ec639;
+}
+.shipping {
+    position: relative;
+}
+
+.two {
+    margin-top: 25px;
+    margin-left: -15px;
+    font-size: 10px;
+    position: absolute;
+}
+
+.two:hover {
+    color: white;
+}
+
+/* list */
+.sub-language {
+    margin-top: 10px;
+    background-color: rgb(242, 236, 236);
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    width: 200px;
+    border-radius: 10px;
+    visibility: hidden;
+}
+
+.sub-language li {
+    width: 150px;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    list-style-type: none;
+}
+
+.sub-language li:hover {
+    color: #9ec639;
+}
+
+.line {
+    margin-top: -230px;
+}
+
+.header {
+    display: flex;
+}
+
+.broccoli-image img {
+    width: 150px;
+    height: 100px;
+    margin-left: 180px;
+}
+
+.home {
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.home:hover a {
+    color: #9ec639;
+}
+
+.homes {
+    margin-left: 80px;
+    margin-top: 20px;
+}
+.user i {
+    width: 50px;
+    height: 50px;
+    padding: 16px;
+    color: black;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    margin-left: 10px;
+    border-radius: 50%;
+    margin-top: 20px;
+
+}
+
+.user:hover i {
+    color: white;
+    background-color: #9ec639;
+}
+
+.info {
+    display: flex;
+    width: 500px;
+    margin: 10px 50px;
+    font-size: 13px;
+    font-family: "Roboto", sans-serif;
+}
+
+/* get-a-quate */
+.get-a-quate button {
+    width: 150px;
+    padding: 15px;
+    margin: 20px 50px;
+    background-color: #80b500;
+    border: none;
+    font-size: 16px;
+}
+.get-a-quate button a{
+    color: white;
+}
+
+/* explore product */
+.explore-product {
+    padding: 80px;
+    background-color: #f7f5eb;
+    position: relative;
+   
+}
+
+.explore-apple {
+    padding: 10px;
+    font-size: 15px;
+}
+
+.explore-title {
+    font-size: 50px;
+}
+
+.explore-parah {
+    width: 450px;
+    padding: 10px;
+}
+
+.explore-line {
+    width: 50px;
+    border: 1px solid black;
+    transform: rotate(90deg);
+    margin-left: -30px;
+    margin-top: -30px;
+}
+.favourite-food{
+    margin-left: 100px;
+}
+.explore-btn button {
+    width: 180px;
+    padding: 15px;
+    margin: 8px;
+    background-color: #9ec639;
+    border: none;
+    margin-top: 50px;
+}
+
+.explore-btn {
+    width: 200px;
+    height: 50px;
+    padding: 10px;
+    margin: 10px;
+    background-color: #9ec639;
+    border: none;
+    margin-top: 50px;
+}
+
+.explore-btn a {
+    color: white;
+}
+
+.explore-btn:hover a {
+    color: black;
+}
+
+.explore-image {
+    margin-left: 800px;
+    margin-top: -440px;
+}
+
+/* media query */
+@media only screen and (max-width: 768px) {
+    body {
+        background-color: lightblue;
+    }
+    .resp-sub-header {
+        display: flex;
+        flex-direction: row;
+        margin-left: 5px;
+    }
+
+    .resp-location {
+        margin-left: -10px;
+    }
+
+    .resp-languages {
+        margin-left: 260px;
+    }
+
+    .resp-header {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .resp-icon {
+        margin-left: -20px;
+    }
+
+    .resp-info {
+       visibility: hidden;
+    }
+
+    .resp-broccoli-image {
+        padding: 20px;
+        margin-left: -100px;
+    }
+
+    .resp-search {
+        margin-left: -630px;
+    }
+    .resp-home {
+        padding: 5px;
+        margin-left: 1px;
+    }
+    .resp-explore-image {
+        margin-left: -1px;
+        margin-top: -1px;
+    }
+    .resp-get-a-quate{
+       visibility: hidden;
+    }
+    
+    
+}
+
+/* order */
+.order {
+    padding: 40px;
+    margin: 80px;
+    background-color: #fdfdfd;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    display: flex;
+    
+}
+.trolley {
+    display: flex;
+    margin-left: 200px;
+
+}
+.trolley-parah {
+    line-height: 25px;
+}
+
+.monay {
+    display: flex;
+}
+
+.money-image {
+    margin-left: 20px;
+    margin-top: -25px;
+}
+
+.money-parah {
+    line-height: 25px;
+}
+
+.credit-card {
+    display: flex;
+}
+
+.credit-card-image {
+    margin-left: 20px;
+}
+
+.credit-card-parah {
+    line-height: 25px;
+}
+
+/* food-store */
+.food-store {
+    display: flex;
+    padding: 10px;
+    margin: 30px;
+    margin-left: 200px;
+}
+
+.food-store-about {
+    margin-left: 80px;
+    color: #9ec639;
+}
+
+.food-store-heading {
+    margin-top: 50px;
+    margin-left: -180px;
+}
+
+.organic {
+    font-size: 40px;
+}
+
+.store {
+    font-size: 40px;
+}
+
+.food-store-parah {
+    width: 450px;
+    height: 80px;
+    padding: 15px 30px;
+    line-height: 25px;
+}
+
+.food-store-line {
+    width: 60px;
+    border: 1.2px solid #9ec639;
+    border-radius: 10px;
+    transform: rotate(90deg);
+    margin-left: -30px;
+    margin-top: -40px;
+}
+
+.food-store-paragraph {
+    width: 400px;
+    height: 80px;
+    margin-top: 50px;
+    line-height: 25px;
+    line-height: 25px;
+}
+
+.jerry {
+    padding: 10px 0;
+    margin-top: 50px;
+}
+
+.mehedi {
+    margin-left: 130px;
+    margin-top: -100px;
+}
+
+.director {
+    margin-top: -20px;
+}
+
+/* top categories */
+
+.categories {
+    height: 300px;
+    padding: 100px;
+    margin-top: 100px;
+    font-size: 20px;
+    color: white;
+    background-image: url('./assets/imges/green_leaves_1.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    position: relative;
+}
+
+.categories-items {
+    width: 100%;
+    height: 270px;
+    padding: 10px;
+    background-color: #f7f5eb;
+    position: absolute;
+    display: flex;
+}
+
+.browse {
+    width: 270px;
+    height: 250px;
+    padding: 50px;
+    margin: 0px 0px;
+    margin-top: -120px;
+    background-color: white;
+}
+
+.browse-image {
+    margin-left: 30px;
+}
+.browse-heading {
+    margin: 8px;
+    margin-left: 45px;
+}
+
+.browse-heading:hover a {
+    color: #9ec639;
+}
+
+.browse-parah {
+    margin-left: 47px;
+}
+.vegetable{
+    width: 270px;
+    height: 250px;
+    padding: 50px;
+    margin: 0px 55px;
+    margin-top: -120px;
+    background-color: white;
+}
+.vegetable-image {
+    margin-left: 30px;
+}
+
+.vegetable-heading {
+    margin: 8px;
+    margin-left: 45px;
+}
+
+.vegetable-heading:hover a {
+    color: #9ec639;
+}
+
+.vegetable-parah {
+    margin-left: 50px;
+}
+
+.fruit {
+    width: 270px;
+    height: 250px;
+    padding: 50px;
+    margin: 10px 50px;
+    margin-top: -120px;
+    background-color: white;
+}
+
+.fruit-image {
+    margin-left: 30px;
+}
+
+.fruit-heading {
+    margin: 8px;
+    margin-left: 65px;
+}
+
+.fruit-heading:hover a {
+    color: #9ec639;
+}
+
+.fruit-parah {
+    margin-left: 53px;
+}
+
+/* our products */
+.our-product {
+    margin-top: 350px;
+}
+
+.product-heading {
+    font-size: 20px;
+    text-align: center;
+}
+
+/* product items */
+.product-item {
+    padding: 20px;
+    margin: 20px;
+    margin-left: 300px;
+    display: flex;
+    user-select: none;
+}
+
+/* food */
+.product-food {
+    width: 170px;
+    height: 10px;
+    padding: 20px;
+    margin: 10px;
+    margin-bottom: 50px;
+    border-right: 3px solid #d1e0e0;
+}
+
+.product-food:hover a {
+    color: #9ec639;
+    border-bottom: 2px solid #9ec639;
+}
+
+/* vegetable*/
+.product-vegetable {
+    width: 170px;
+    height: 10px;
+    padding: 20px;
+    margin: 10px;
+    border-right-width: px;
+    margin-bottom: 50px;
+    border-right: 3px solid #d1e0e0;
+}
+
+.product-vegetable:hover a {
+    color: #9ec639;
+    border-bottom: 2px solid #9ec639;
+}
+
+/* dried food */
+.product-dried-food {
+    width: 170px;
+    height: 10px;
+    padding: 20px;
+    margin: 10px;
+    margin-bottom: 50px;
+    border-right: 3px solid #d1e0e0;
+}
+
+.product-dried-food:hover a {
+    color: #9ec639;
+    border-bottom: 2px solid #9ec639;
+}
+
+/* bread */
+.product-bread {
+    width: 170px;
+    height: 10px;
+    padding: 20px;
+    margin: 10px;
+    margin-bottom: 50px;
+    border-right: 3px solid #d1e0e0;
+}
+
+.product-bread:hover a {
+    color: #9ec639;
+    border-bottom: 2px solid #9ec639;
+}
+
+/* fish */
+.product-fish {
+    width: 170px;
+    height: 10px;
+    padding: 20px;
+    margin: 10px;
+    margin-bottom: 50px;
+}
+
+.product-fish:hover a {
+    color: #9ec639;
+    border-bottom: 2px solid #9ec639;
+}
+
+/* carrots  */
+.carrots-group {
+    margin: 50px;
+    display: flex;
+}
+
+/* tomato */
+.tomato {
+    width: 250px;
+    height: 370px;
+    background-color: white;
+    border: 2px solid #f6f6f6;
+    margin-left: 80px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    position: relative;
+}
+
+.tomato:hover {
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+/* tomato star */
+.tomato-star {
+    text-align: center;
+}
+
+.tomato-star i {
+    line-height: 40px;
+    color: #ffb800;
+}
+
+.tomato-star i:hover {
+    color: #9ec639;
+}
+
+/* tomato parah */
+.tomato-parah {
+    width: 60px;
+    padding: 10px;
+    margin: 10px;
+    margin-left: 170px;
+    border-radius: 13px 0;
+    color: white;
+    background-color: #9ec639;
+    text-align: center;
+    position: absolute;
+}
+
+/* tomato number */
+.tomato-num {
+    color: #9ec639;
+}
+
+/* tomato money */
+.tomato-money {
+    font-size: 20px;
+}
+
+.tomato-money-doller {
+    font-size: 20px;
+    line-height: 50px;
+}
+
+.tomato-star span {
+    color: #80b500;
+    ;
+}
+
+.tomato-star del {
+    color: #b3d366;
+}
+
+/* tomato group */
+.tomato-group:hover {
+    color: #9ec639;
+}
+
+/* tomato icon */
+.tomato-icon {
+    position: absolute;
+    visibility: hidden;
+}
+
+.tomato:hover .tomato-icon {
+    visibility: visible;
+}
+
+/* hover icons */
+.fa-eye {
+    width: 50px;
+    height: 50px;
+    padding: 15px;
+    margin-top: 100px;
+    margin-left: 50px;
+    background-color: #ffffff;
+    color: black;
+    text-align: center;
+    border-radius: 50%;
+}
+
+.fa-eye:hover {
+    color: white;
+    background-color: #9ec639;
+}
+
+.fa-shopping-cart {
+    width: 50px;
+    height: 50px;
+    padding: 15px;
+    background-color: #ffffff;
+    color: black;
+    text-align: center;
+    border-radius: 50%;
+}
+
+.fa-shopping-cart:hover {
+    color: white;
+    background-color: #9ec639;
+}
+
+.fa-heart {
+    width: 50px;
+    height: 50px;
+    padding: 15px;
+    background-color: #ffffff;
+    color: black;
+    text-align: center;
+    border-radius: 50%;
+}
+
+.fa-heart:hover {
+    color: white;
+    background-color: #9ec639;
+}
+
+/* rating */
+.rating {
+    height: 350px;
+    background-color: #0d201b;
+    display: flex;
+}
+
+/* active client */
+.active-client {
+    width: 250px;
+    height: 100px;
+    padding: 10px;
+    margin: 10px;
+    margin-left: 90px;
+    text-align: center;
+}
+
+/* active image */
+.active-image {
+    margin-top: 60px;
+}
+
+/* active rate */
+.active-rate {
+    font-size: 40px;
+    line-height: 60px;
+    color: white;
+}
+
+/* active client */
+.client {
+    font-size: 28px;
+    color: white;
+}
+.Features{
+    margin-top: 20px;
+    font-size: 50px;
+    text-align: center;
+}
+
+.del-doller {
+    line-height: 40px;
+    padding: 50px;
+}
+
+/* groceries */
+.groceries {
+    height: 350px;
+    background-color: #0d201b;
+    margin-top: 120px;
+    display: flex;
+}
+
+.gloceries-heading {
+    margin: 50px 150px;
+    color: #9ec639;
+    text-align: center;
+}
+
+.gloceries-image {
+    margin-left: 100px;
+}
+
+.gloceries-heading h1 {
+    line-height: 150px;
+    font-size: 50px;
+    color: white;
+    margin: 10px 0;
+}
+
+.make {
+    padding: 20px;
+    color: white;
+    border: none;
+    background-color: #80b500;
+    font-size: 13px;
+}
+
+/* contact */
+.contact {
+    width: 100px;
+    height: 100px;
+    padding: 20px;
+    color: white;
+    border: 2px solid rgb(92, 90, 90);
+    font-size: 13px;
+}
+
+.make:hover {
+    color: black;
+    background-color: white;
+}
+
+.contact:hover {
+    background-color: #9ec639;
+}
+
+/* leatest blog */
+.leatest {
+    margin-top: 80px;
+
+}
+
+.leatest-heading {
+    margin: 30px;
+    text-align: center;
+}
+
+/* blog */
+.leatest-blog {
+    margin-left: 100px;
+    display: flex;
+}
+
+.blog {
+    width: 404px;
+    height: 500px;
+    border: 2px solid #f6f6f6;
+    margin-left: 30px;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+
+.leatest-admin {
+    padding: 10px;
+    display: flex;
+}
+
+/* service */
+.service {
+    margin-left: 50px;
+}
+
+.leatest-common {
+    padding: 10px;
+}
+
+/* calender */
+.calender {
+    padding: 30px;
+    display: flex;
+}
+
+/* read more */
+.read-more {
+    color: #80b500;
+    margin-left: 150px;
+}
+
+/* home delivery */
+.home-delivery {
+    width: 1000px;
+    height: 200px;
+    margin: 100px 250px;
+    margin-top: 100px;
+    border: 2px solid white;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    display: flex;
+}
+
+.delivery-image {
+    width: 500px;
+    padding: 20px;
+    border-right: 2px solid #e5eaee;
+    display: flex;
+}
+
+.delivery-heading h4 {
+    line-height: 40px;
+}
+
+.delivery-picture {
+    width: 500px;
+    padding: 20px;
+    border-right: 2px solid #e5eaee;
+    display: flex;
+}
+
+/* footer */
+.privacy-policy {
+    margin-top: 80px;
+    background-color: #0d201b;
+}
+
+.privacy {
+    display: flex;
+    padding: 30px;
+}
+
+/* location */
+.privacy-location p {
+    width: 300px;
+    color: white;
+    line-height: 30px;
+}
+
+.privacy-location i {
+    padding: 10px 0;
+    color: white;
+}
+
+.privacy-location a {
+    width: 100px;
+    height: 0px;
+    color: white;
+    line-height: 40px;
+}
+
+.privacy-location a:hover {
+    color: #80b500;
+}
+
+/* media */
+.privacy-media {
+    color: white;
+    list-style-type: none;
+}
+
+.privacy-media a {
+    color: white;
+}
+
+.privacy-icon {
+    padding: 10px 0;
+    color: white;
+}
+
+.privacy-icon a i {
+    padding: 10px 0;
+    margin: 10px;
+    color: white;
+}
+
+.privacy-service {
+    margin-left: 20px;
+    padding: 10px 30px;
+    color: white;
+}
+
+.privacy-service h3 {
+    line-height: 60px;
+}
+
+.privacy-service li {
+    line-height: 40px;
+    list-style-type: none;
+}
+
+.privacy-service li:hover {
+    color: #80b500;
+}
+
+/* newspaper */
+.privacy-news {
+    color: white;
+    padding: 20px;
+    line-height: 30px;
+}
+
+/* email */
+.privacy-email {
+    width: 250px;
+    height: 60px;
+    padding: 20px;
+    position: relative;
+}
+
+.privacy-news i {
+    width: 70px;
+    height: 60px;
+    padding: 15px;
+    color: white;
+    background-color: #80b500;
+    font-size: 30px;
+    position: absolute;
+}
+
+.privacy-news i:hover {
+    background-color: #0d201b;
+}
+
+.privacy-accept {
+    color: white;
+}
+
+/* terms and condition */
+.right {
+    background-color: #0d201b;
+    padding: 30px 0;
+    display: flex;
+}
+
+.right-all {
+    margin-left: 10px;
+    padding: 10px;
+    color: white;
+}
+
+.condition {
+    padding: 5px;
+    margin-left: 700px;
+    display: flex;
+    color: white;
+}
+
+.terms a {
+    padding: 10px;
+    color: white;
+}
+
+.terms a:hover {
+    color: #80b500;
+}
+
+.claim a {
+    padding: 10px;
+    color: white;
+}
+
+.claim a:hover {
+    color: #80b500;
+}
+
+.condition-policy a {
+    padding: 10px;
+    color: white;
+}
+
+.condition-policy a:hover {
+    color: #80b500;
+}
+
+.condition-policy a:hover {
+    color: #80b500;
+}
+
+/* media query */
+@media only screen and (max-width: 768px) {
+    body {
+        background-color: lightblue;
+    }
+
+    .resp-food-store {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .resp-food-store-about {
+        margin-top: 30px;
+    }
+    .resp-food-store-heading{
+       margin-left: 20px;
+    }
+
+    /* resp categories */
+
+    .resp-browse {
+        margin-left:20px; 
+        width: 210px;
+    }
+
+    .resp-browse-image {
+        margin-left: -1px;
+    }
+
+    .resp-browse-heading {
+        margin-left: -1px;
+    }
+
+    .resp-browse-parah {
+        margin-left: -1px;
+    }
+
+    .resp-vegitable {
+       margin-left: -10px;
+        width: 210px;
+    }
+
+    .resp-vegitable-image {
+        margin-left: -1px;
+    }
+
+    .resp-vegetable-heading {
+        margin-left: 1px;
+    }
+
+    .resp-vegetable-parah {
+        margin-left: -1px;
+    }
+
+    .resp-fruit {
+        width: 350px;
+        margin-left: -10px;
+    }
+    .resp-meat{
+        visibility: hidden;
+    }
+
+    .resp-fruit-image {
+        margin-left: -1px;
+    }
+
+    .resp-fruit-heading {
+        margin-left: -1px;
+    }
+
+    .resp-fruit-parah {
+        margin-left: -1px;
+    }
+
+    .resp-product-item {
+       margin-left: 80px;
+       display: flex;
+        flex-wrap: wrap;
+    }
+
+    .resp-carrots-group {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .resp-tomato {
+        margin-top: 10px;
+    }
+
+    .resp-active-client {
+        margin-left: -1px;
+        padding: 10px;
+        width: 200px;
+    }
+
+    .resp-feature-product {
+        margin-left: 150px;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .resp-feature {
+        margin-top: 10px;
+    }
+
+    .resp-feature-mango {
+        margin-top: 10px;
+    }
+
+    .resp-groceries {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .resp-gloceries-image {
+        margin-left: -30px;
+        width: 100px;
+        visibility: hidden;
+    }
+
+    .resp-gloceries-heading {
+        margin-left: 100px;
+    }
+
+    .resp-gloceries-informer {
+        visibility: hidden;
+    }
+
+    .resp-leatest-blog {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .resp-blog {
+        margin-top: 10px;
+    }
+
+    .resp-home-delivery {
+        width: 660px;
+        height: 250px;
+        margin-left: 30px;
+    }
+
+    .resp-delivery-image {
+        width: 330px;
+    }
+
+    .resp-delivery-heading {
+        padding: 0 15px;
+    }
+
+    .resp-delivery-picture {
+        width: 330px;
+    }
+
+    .resp-condition {
+        margin-left: -1px;
+    }
+
+    .resp-privacy {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .resp-privacy-service {
+        margin-left: -1px;
+    }
+
+    .resp-privacy-email {
+        width: 200px;
+    }
+
+    .resp-privacy-service {
+        width: 300px;
+    }
+
+    .resp-order {
+        width: 600px;
+    }
+
+    .resp-trolly {
+        margin-left: -40px;
+    }
+}
